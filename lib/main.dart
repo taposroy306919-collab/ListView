@@ -5,15 +5,15 @@ void main(){
   runApp(
     MaterialApp(
       home: Scaffold(
-        body: ListView(
-          children: [
-            for(int i=0; i<=30; i++)
-              CircleAvatar(
-                radius: 20,
+        body: ListView.builder(
+          itemCount: 50,
+            itemBuilder: (context, i) {
+              return CircleAvatar(
+                radius: 15,
                 child: Text("$i"),
-              )
-          ],
-        ),
+              );
+            }
+        )
       ),
     ),
   );
