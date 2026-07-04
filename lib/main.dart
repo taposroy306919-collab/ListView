@@ -7,13 +7,8 @@ void main(){
       home: Scaffold(
         body: Column(
           children: [
-            Text("00"),
-            Text("00"),
-            Text("00"),
-            Text("00"),
-            Text("00"),
-            Text("00"),
-            Text("00"),
+            for(int i=0; i<=10; i++)
+              Text("$i")
           ],
         ),
       ),
