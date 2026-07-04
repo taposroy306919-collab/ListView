@@ -1,153 +1,129 @@
-
 import 'package:flutter/material.dart';
 //ListView
 
-List<dynamic> p = [
+List product = [
   {
-    "name": "Tapos Roy",
-    "dept": "CSE",
-    "batch": "20",
+    "name": "MacBook Air M2",
+    "category": "Laptop",
+    "price": "1300",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
   },
   {
-    "name": "Sourav Das",
-    "dept": "EEE",
-    "batch": "21",
+    "name": "Dell XPS 13",
+    "category": "Laptop",
+    "price": "1250",
+    "image": "https://images.unsplash.com/photo-1593642634367-d91a135587b5",
   },
   {
-    "name": "Anik Roy",
-    "dept": "BBA",
-    "batch": "22",
+    "name": "Apple Watch Series 9",
+    "category": "Smartwatch",
+    "price": "450",
+    "image": "https://images.unsplash.com/photo-1510017803434-a899398421b3",
   },
   {
-    "name": "Sayan Paul",
-    "dept": "CSE",
-    "batch": "20",
+    "name": "Sony WH-1000XM5",
+    "category": "Audio",
+    "price": "350",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
   },
   {
-    "name": "Rohan Saha",
-    "dept": "ME",
-    "batch": "19",
+    "name": "Canon EOS R10",
+    "category": "Camera",
+    "price": "1000",
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32",
   },
   {
-    "name": "Amit Kumar",
-    "dept": "CSE",
-    "batch": "21",
+    "name": "iPad Pro",
+    "category": "Tablet",
+    "price": "1100",
+    "image": "https://images.unsplash.com/photo-1587033411391-5d9e51cce126",
   },
   {
-    "name": "Subhajit Roy",
-    "dept": "Civil",
-    "batch": "20",
+    "name": "MacBook Air M2",
+    "category": "Laptop",
+    "price": "1300",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
   },
   {
-    "name": "Rupam Das",
-    "dept": "EEE",
-    "batch": "22",
+    "name": "Dell XPS 13",
+    "category": "Laptop",
+    "price": "1250",
+    "image": "https://images.unsplash.com/photo-1593642634367-d91a135587b5",
   },
   {
-    "name": "Arindam Paul",
-    "dept": "CSE",
-    "batch": "23",
+    "name": "Apple Watch Series 9",
+    "category": "Smartwatch",
+    "price": "450",
+    "image": "https://images.unsplash.com/photo-1510017803434-a899398421b3",
   },
   {
-    "name": "Debashis Roy",
-    "dept": "BBA",
-    "batch": "20",
+    "name": "Sony WH-1000XM5",
+    "category": "Audio",
+    "price": "350",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
   },
   {
-    "name": "Sanjib Das",
-    "dept": "ME",
-    "batch": "21",
+    "name": "Canon EOS R10",
+    "category": "Camera",
+    "price": "1000",
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32",
   },
   {
-    "name": "Biplob Saha",
-    "dept": "CSE",
-    "batch": "19",
-  },
-  {
-    "name": "Prasenjit Roy",
-    "dept": "EEE",
-    "batch": "22",
-  },
-  {
-    "name": "Sudip Paul",
-    "dept": "Civil",
-    "batch": "20",
-  },
-  {
-    "name": "Arnab Das",
-    "dept": "CSE",
-    "batch": "21",
-  },
-  {
-    "name": "Kaushik Roy",
-    "dept": "BBA",
-    "batch": "23",
-  },
-  {
-    "name": "Suman Saha",
-    "dept": "EEE",
-    "batch": "20",
-  },
-  {
-    "name": "Biswajit Paul",
-    "dept": "CSE",
-    "batch": "22",
-  },
-  {
-    "name": "Joydeep Roy",
-    "dept": "ME",
-    "batch": "21",
-  },
-  {
-    "name": "Abhishek Das",
-    "dept": "Civil",
-    "batch": "19",
+    "name": "iPad Pro",
+    "category": "Tablet",
+    "price": "1100",
+    "image": "https://images.unsplash.com/photo-1587033411391-5d9e51cce126",
   },
 ];
-void main(){
+
+void main() {
   runApp(
     MaterialApp(
       home: Scaffold(
         appBar: AppBar(
           centerTitle: true,
-          title: Text("ListView Use"),
+          title: Text("Product List By ListView Use"),
           backgroundColor: Colors.orange,
         ),
         body: ListView.builder(
-          itemCount: p.length,
-            itemBuilder: (context, i) {
-              return Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 1),
-                child: Card(
-                  elevation: 3,
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(2),
-                  ),
-                  child: ListTile(
-                    tileColor: Colors.greenAccent,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(10),
-                    ),
-                    onTap: () {},
-                    leading: const CircleAvatar(
-                      child: Icon(Icons.person),
-                    ),
-                    title: Text(p[i]["name"]),
-                    subtitle: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text("Department: ${p[i]["dept"]}"),
-                        Text("Batch: ${p[i]["batch"]}"),
-                      ],
-                    ),
-                    trailing: const CircleAvatar(
-                      child: Text("View"),
-                    ),
-                  )
+          itemCount: product.length,
+          itemBuilder: (context, i) {
+            return Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 1),
+              child: Card(
+                elevation: 3,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(2),
                 ),
-              );
-            }
-        )
+                child: ListTile(
+                  tileColor: Colors.greenAccent,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  onTap: () {},
+                  leading: ClipRRect(
+                    borderRadius: BorderRadius.circular(10),
+                    child: Image.network(
+                      product[i]["image"],
+                      width: 50,
+                      height: 50,
+                      fit: BoxFit.cover,
+                    ),
+                  ),
+                  title: Text(product[i]["name"]),
+                  subtitle: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text("Category: ${product[i]["category"]}"),
+                      Text("price: ${product[i]["price"]}"),
+                    ],
+                  ),
+                  trailing: const CircleAvatar(child: Text("View")),
+                ),
+              ),
+            );
+          },
+        ),
       ),
     ),
   );
