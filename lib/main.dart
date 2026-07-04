@@ -8,7 +8,10 @@ void main(){
         body: Column(
           children: [
             for(int i=0; i<=10; i++)
-              Text("$i")
+              CircleAvatar(
+                radius: 20,
+                child: Text("$i"),
+              )
           ],
         ),
       ),
